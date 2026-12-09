@@ -54,7 +54,7 @@ function ReserveAirlineSeat(){
                             seats[index] = true;
                             console.log("\n\t======== Boarding Pass =========\n");
                             console.log(`Seat number: ${index + 1}\n`);
-                            console.log("Section: Economy Class\n");
+                            console.log("Section: First Class\n");
                             break;
                             
                              }
