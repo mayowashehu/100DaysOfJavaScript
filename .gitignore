@@ -1,0 +1,17 @@
+# JavaScript / Node.js
+node_modules/
+npm-debug.log*
+.env
+
+# IDEs & Editors (VS Code, IntelliJ, Eclipse)
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*.txt
