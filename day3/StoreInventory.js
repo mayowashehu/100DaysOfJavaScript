@@ -67,4 +67,3 @@ console.log(applyDiscount("Louis vuitton", 90));
 console.log(applyDiscount("Ferragamo", 95));
 
 // Print All Product
-console.log(printAllProduct())
